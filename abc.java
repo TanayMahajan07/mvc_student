@@ -1,7 +1,10 @@
 public class Student{
+    private String name;
 
-    studetn(){
+    student(){
       System.out.print("Student Constructor");
     }
+
+    
   
 }
